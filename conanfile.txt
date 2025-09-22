@@ -1,0 +1,12 @@
+[requires]
+fmt/10.1.1
+sfml/2.6.2
+glog/0.7.1
+
+
+[generators]
+BazelDeps
+BazelToolchain
+
+[layout]
+bazel_layout

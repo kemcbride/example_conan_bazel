@@ -1,0 +1,7 @@
+.jj
+bazel-bin
+bazel-example_conan_bazel
+bazel-out
+bazel-testlogs
+conan
+*.lock
