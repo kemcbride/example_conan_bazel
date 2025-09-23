@@ -4,4 +4,6 @@ bazel-example_conan_bazel
 bazel-out
 bazel-testlogs
 conan
+sprites
 *.lock
+*.zip
